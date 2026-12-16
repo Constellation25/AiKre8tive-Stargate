@@ -1,0 +1,11 @@
+{
+  "node": "AiKre8tive-Stargate",
+  "repo": "Constellation25/AiKre8tive-Stargate",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/AiKre8tive-Stargate_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 2,
+  "ts": "2026-12-16T12:58:17Z"
+}
