@@ -1,0 +1,25 @@
+{
+  "repo": "Constellation25/AiKre8tive-Stargate",
+  "stack": [
+    ".json(4)",
+    "no_ext(3)",
+    ".html(3)",
+    ".sh(2)"
+  ],
+  "what_it_does": "Sovereign AIOS Node** \u2022 `Constellation25/AiKre8tive-Stargate` \u2022 License: `Apache-2.0",
+  "file_count": 19,
+  "gh_pages_url": "https://constellation25.github.io/AiKre8tive-Stargate/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/pruned/node/AiKre8tive-Stargate__README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/pruned/node/AiKre8tive-Stargate__ai-kre8tive-stargate__README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/pruned/node/AiKre8tive-Stargate__logs__echo_mimic_report.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/pruned/node/AiKre8tive-Stargate__logs__sovereign_broadcast_payload.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/pruned/node/AiKre8tive-Stargate__platform__PlanetaryAgentsDeployment__README.md",
+    "recovered://ALL-FILES/termux_home/c25-os25/modules/17_Echo/related/AiKre8tive-Stargate__logs__echo_mimic_report.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AiKre8tive-Stargate/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AiKre8tive-Stargate/ai-kre8tive-stargate/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AiKre8tive-Stargate/docs/sovereign_manifesto.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/AiKre8tive-Stargate/logs/echo_mimic_report.md"
+  ],
+  "synced_at": "2026-12-21T21:12:25.151729"
+}
